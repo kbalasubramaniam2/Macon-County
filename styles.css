@@ -1,0 +1,281 @@
+/* Macon County Stylesheet */
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    color: #333333;
+    background-color: #FFFFFF;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #1F4D3A;
+}
+
+h1 { font-size: 36px; }
+h2 { font-size: 28px; }
+h3 { font-size: 22px; }
+
+/* Accessibility skip link */
+.skip-link {
+    position: absolute;
+    top: -45px;
+    left: 10px;
+    background-color: #C8A44D;
+    color: #000000;
+    padding: 8px 14px;
+    font-weight: 600;
+    text-decoration: none;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* Header and Logo */
+.top-header {
+    background-color: #FFFFFF;
+    border-bottom: 3px solid #C8A44D;
+    padding: 15px 0;
+}
+
+.county-logo {
+    width: 60px;
+    height: 60px;
+    margin-right: 12px;
+}
+
+.county-name {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1F4D3A;
+    line-height: 1.2;
+}
+
+.county-date {
+    display: block;
+    font-size: 14px;
+    color: #555555;
+}
+
+/* Navigation */
+.county-nav {
+    background-color: #1F4D3A;
+}
+
+.county-nav .nav-link {
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    padding: 12px 16px;
+}
+
+.county-nav .nav-link:hover,
+.county-nav .nav-link:focus {
+    color: #C8A44D;
+    background-color: #16382a;
+}
+
+.county-nav .nav-link.active {
+    background-color: #C8A44D;
+    color: #111111;
+}
+
+.county-nav .dropdown-menu {
+    background-color: #1F4D3A;
+    border: 1px solid #C8A44D;
+}
+
+.county-nav .dropdown-item {
+    color: #FFFFFF;
+}
+
+.county-nav .dropdown-item:hover,
+.county-nav .dropdown-item.active {
+    background-color: #C8A44D;
+    color: #111111;
+}
+
+/* Buttons */
+.county-btn {
+    background-color: #1F4D3A;
+    color: #FFFFFF;
+    font-weight: 600;
+    border: none;
+    padding: 10px 20px;
+}
+
+.county-btn:hover {
+    background-color: #16382a;
+    color: #FFFFFF;
+}
+
+.gold-btn {
+    background-color: #C8A44D;
+    color: #111111;
+    font-weight: 600;
+    border: none;
+    padding: 10px 20px;
+}
+
+.gold-btn:hover {
+    background-color: #b5923e;
+    color: #000000;
+}
+
+/* Hero Carousel */
+.hero-image {
+    height: 320px;
+    object-fit: cover;
+    filter: brightness(55%);
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    color: #FFFFFF;
+}
+
+.hero-overlay h1,
+.hero-overlay h2 {
+    color: #FFFFFF;
+}
+
+/* Interior Page Banner */
+.page-banner {
+    background-color: #1F4D3A;
+    background-size: cover;
+    background-position: center;
+    padding: 60px 0;
+    color: #FFFFFF;
+    position: relative;
+}
+
+.page-banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(31, 77, 58, 0.8);
+}
+
+.page-banner .container {
+    position: relative;
+    z-index: 1;
+}
+
+.page-banner h1 {
+    color: #FFFFFF;
+}
+
+/* Sections and Cards */
+.gray-section {
+    background-color: #F4F4F4;
+    padding: 50px 0;
+}
+
+.white-section {
+    background-color: #FFFFFF;
+    padding: 50px 0;
+}
+
+.service-box {
+    display: block;
+    background-color: #FFFFFF;
+    border: 1px solid #dddddd;
+    border-top: 4px solid #1F4D3A;
+    padding: 25px;
+    height: 100%;
+    text-decoration: none;
+    color: #333333;
+    border-radius: 4px;
+}
+
+.service-box:hover {
+    border-top-color: #C8A44D;
+    background-color: #fafafa;
+}
+
+.info-panel {
+    background-color: #F4F4F4;
+    border-left: 4px solid #C8A44D;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.contact-panel {
+    background-color: #1F4D3A;
+    color: #FFFFFF;
+    padding: 25px;
+    border-radius: 4px;
+}
+
+.contact-panel h3 {
+    color: #C8A44D;
+}
+
+.announcement-card {
+    background-color: #FFFFFF;
+    border-left: 4px solid #1F4D3A;
+    padding: 20px;
+}
+
+.event-card,
+.department-card,
+.feature-card {
+    background-color: #FFFFFF;
+    border: 1px solid #dddddd;
+    padding: 20px;
+    height: 100%;
+    border-radius: 4px;
+}
+
+.table thead {
+    background-color: #1F4D3A;
+    color: #FFFFFF;
+}
+
+/* Footer */
+.county-footer {
+    background-color: #1F4D3A;
+    color: #FFFFFF;
+    padding: 40px 0 20px;
+    border-top: 4px solid #C8A44D;
+}
+
+.county-footer h3 {
+    color: #C8A44D;
+}
+
+.county-footer a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.county-footer a:hover {
+    text-decoration: underline;
+    color: #C8A44D;
+}
+
+/* Media Queries for Responsive Adjustments */
+@media (max-width: 768px) {
+    h1 { font-size: 28px; }
+    h2 { font-size: 24px; }
+    h3 { font-size: 20px; }
+    
+    .hero-image {
+        height: 240px;
+    }
+}
